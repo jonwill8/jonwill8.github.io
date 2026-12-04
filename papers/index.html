@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications · Jonathan Williams</title>
+<meta name="description" content="Publications by Jonathan Williams on looped language models, latent reasoning, reinforcement learning, and test-time alignment.">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Publications · Jonathan Williams">
+<meta property="og:url" content="https://jonwill8.github.io/papers/">
+<meta property="og:image" content="https://jonwill8.github.io/assets/img/headshot-800.jpg">
+<link rel="canonical" href="https://jonwill8.github.io/papers/">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+<link href="/assets/site.css?v=1" rel="stylesheet">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/img/favicon.svg" alt="" aria-hidden="true">Jonathan Williams</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/papers/" class="active" aria-current="page">Publications</a>
+      <a href="/fun/">Fun</a>
+      <a href="/assets/files/cv.pdf" class="nav-cta">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 1.75h5.5l3 3v9.5H4z"/><path d="M9.25 1.75V5h3.25"/><path d="M6 8.25h4.5M6 10.75h4.5"/></svg>
+        <span>CV</span>
+      </a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span class="burger" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="page" id="main" tabindex="-1">
+    <h1>Publications</h1>
+    <p class="lede">Papers on looped language models, latent reasoning, and reinforcement learning for reasoning. The full list is on <a href="https://scholar.google.com/citations?user=nNsp3XMAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+  </div>
+</section>
+
+<section class="journal">
+  <div class="page">
+    <ul class="pubs">
+      <li class="pub">
+        <div class="pub-venue"><span class="pill grey">arXiv 2026</span></div>
+        <div class="pub-body">
+          <h2 class="pub-title"><a href="https://arxiv.org/abs/2612.04683">Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models</a></h2>
+          <p class="pub-authors"><b>Jonathan Williams</b>, Wenhao Chai, Esin Tureci, Karthik Narasimhan</p>
+          <p class="pub-tldr">Each extra loop helps less as looped models get deeper. Running the last loop twice in parallel and gating the two predictions beats adding another loop, at 14–29% less time per generated token.</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2612.04683">Paper</a></div>
+        </div>
+      </li>
+      <li class="pub">
+        <div class="pub-venue"><span class="pill">NeurIPS 2026</span><small>Workshop Pre-to-Post</small></div>
+        <div class="pub-body">
+          <h2 class="pub-title"><a href="https://arxiv.org/abs/2610.00991">Adapter Thickets: Splitting an RLVR Budget Beats Concentrating It</a></h2>
+          <p class="pub-authors"><b>Jonathan Williams</b>, Esin Tureci, Karthik Narasimhan</p>
+          <p class="pub-tldr">RLVR makes a policy's samples share the same mistakes, which majority voting can't fix. Splitting the same budget across K LoRA adapters, each trained on its own data shard, out-votes one fully trained adapter in all 16 settings.</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2610.00991">Paper</a></div>
+        </div>
+      </li>
+      <li class="pub">
+        <div class="pub-venue"><span class="pill">ICML 2026</span></div>
+        <div class="pub-body">
+          <h2 class="pub-title"><a href="https://arxiv.org/abs/2602.10520">Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models</a></h2>
+          <p class="pub-authors"><b>Jonathan Williams</b>, Esin Tureci</p>
+          <p class="pub-tldr">GRPO only credits a looped model's final latent state. RLTT spreads reward across the whole latent reasoning trajectory, improving mean math accuracy over GRPO by 5.8% at 1.4B and 10.9% at 2.6B.</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2602.10520">Paper</a><a href="https://github.com/jonwill8/RLTT">Code</a></div>
+        </div>
+      </li>
+      <li class="pub">
+        <div class="pub-venue"><span class="pill">NeurIPS 2026</span><small>Evaluations &amp; Datasets Track</small></div>
+        <div class="pub-body">
+          <h2 class="pub-title"><a href="https://arxiv.org/abs/2610.27041">Robustness of Internal Signals for Hallucination Detection in Vision-Language Models</a></h2>
+          <p class="pub-authors">Allison Chen, William Yang, Salma Abdel Magid, <b>Jonathan Williams</b>, Olga Russakovsky, Esin Tureci</p>
+          <p class="pub-tldr">Many VLM hallucination detectors read the model's internal signals. A word's position in the response turns out to be a competitive baseline, and some detectors lean on it as a shortcut, which makes them less visually grounded.</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2610.27041">Paper</a></div>
+        </div>
+      </li>
+      <li class="pub">
+        <div class="pub-venue"><span class="pill">TMLR 2026</span><small>ICML 2025 Workshop PUT</small></div>
+        <div class="pub-body">
+          <h2 class="pub-title"><a href="https://arxiv.org/abs/2412.08812">Test-Time Alignment via Hypothesis Reweighting</a></h2>
+          <p class="pub-authors">Yoonho Lee, <b>Jonathan Williams</b>, Henrik Marklund, Archit Sharma, Eric Mitchell, Anikait Singh, Chelsea Finn</p>
+          <p class="pub-tldr">A reward model with many heads, each a different valid reading of the preference data. A Bayesian update reweights the heads toward a new user from just 1–5 labeled examples.</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2412.08812">Paper</a></div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div>
+      <div class="foot-brand">Jonathan Williams</div>
+      <div class="foot-mail"><a href="mailto:jw4199@princeton.edu">jw4199@princeton.edu</a></div>
+    </div>
+    <div class="foot-meta">© <span data-year>2026</span></div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=1"></script>
+</body>
+</html>

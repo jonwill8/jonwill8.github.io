@@ -1,4 +1,205 @@
----
-layout: home
-author_profile: true
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jonathan Williams</title>
+<meta name="description" content="Jonathan Williams: CS Ph.D. candidate at Princeton University working on latent reasoning, looped language models, and ML for healthcare.">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jonathan Williams">
+<meta property="og:title" content="Jonathan Williams">
+<meta property="og:description" content="CS Ph.D. candidate at Princeton University working on latent reasoning and ML for healthcare.">
+<meta property="og:url" content="https://jonwill8.github.io/">
+<meta property="og:image" content="https://jonwill8.github.io/assets/img/headshot-800.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@joncopewilliams">
+<link rel="canonical" href="https://jonwill8.github.io/">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+<link href="/assets/site.css?v=1" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jonathan Williams",
+  "alternateName": "Jonathan Copeland Williams",
+  "email": "mailto:jw4199@princeton.edu",
+  "url": "https://jonwill8.github.io/",
+  "image": "https://jonwill8.github.io/assets/img/headshot-800.jpg",
+  "jobTitle": "Ph.D. Candidate in Computer Science",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Princeton University" },
+  "alumniOf": [{ "@type": "CollegeOrUniversity", "name": "Stanford University" }],
+  "sameAs": [
+    "https://scholar.google.com/citations?user=nNsp3XMAAAAJ",
+    "https://x.com/joncopewilliams",
+    "https://www.linkedin.com/in/jonathan-copeland-williams-074865178/",
+    "https://www.instagram.com/j0nwilll/"
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/img/favicon.svg" alt="" aria-hidden="true">Jonathan Williams</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/" class="active" aria-current="page">Home</a>
+      <a href="/papers/">Publications</a>
+      <a href="/fun/">Fun</a>
+      <a href="/assets/files/cv.pdf" class="nav-cta">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 1.75h5.5l3 3v9.5H4z"/><path d="M9.25 1.75V5h3.25"/><path d="M6 8.25h4.5M6 10.75h4.5"/></svg>
+        <span>CV</span>
+      </a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span class="burger" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="journal" id="hero">
+  <div class="page" id="main" tabindex="-1">
+    <div class="hero-grid">
+      <div class="hero-main">
+        <h1 class="hero-name">Jonathan Williams</h1>
+        <div class="hero-bio">
+          <p>I'm a second-year Ph.D. candidate in Computer Science at <a href="https://www.cs.princeton.edu/">Princeton University</a>, advised by <a href="https://karthikncode.github.io/">Karthik Narasimhan</a>. I'm grateful to be supported by the <a href="https://www.nsfgrfp.org/">NSF Graduate Research Fellowship</a>, the <a href="https://www.gemfellowship.org/gem-fellowship-program/">GEM Fellowship</a>, and Princeton's <a href="https://gradschool.princeton.edu/financial-support/fellowships/princeton-fellowships/presidents-fellowship">President's Fellowship</a>. Before Princeton, I studied Mathematics at <a href="https://www.stanford.edu/">Stanford</a>, where I was fortunate to be advised by <a href="https://ai.stanford.edu/~cbfinn/">Chelsea Finn</a>, <a href="https://yoonholee.com/">Yoonho Lee</a>, <a href="https://pranavrajpurkar.com/">Pranav Rajpurkar</a>, and <a href="https://mathematics.stanford.edu/people/christine-taylor">Christine Taylor</a>. I have previously interned at <a href="https://research.ibm.com/">IBM Research</a>, where I was fortunate to work with <a href="https://scholar.google.com/citations?hl=en&amp;user=8fMRupoAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Kyongmin Yeo</a>.</p>
+
+          <p>Much of my recent work studies Looped Language Models (LoopLMs), which reuse blocks of layers multiple times per token to achieve strong performance at tight parameter budgets. In <a href="https://arxiv.org/abs/2602.10520">RLTT</a> (ICML 2026), I showed that reinforcement learning works better for LoopLMs when it rewards the whole latent reasoning trajectory instead of only the final state. In <a href="https://arxiv.org/abs/2612.04683">Final-Loop Mixtures</a> (arXiv), I demonstrated that LoopLM pretraining compute is better spent branching wider rather than looping deeper. My most recent non-LoopLM work, <a href="https://arxiv.org/abs/2610.00991">Adapter Thickets</a> (NeurIPS 2026 Pre-to-Post Workshop), analyzes the best means to spend an RLVR budget when one wishes to majority vote at test time.</p>
+
+          <p>Right now, I am focused on latent reasoning and ML for healthcare.</p>
+        </div>
+      </div>
+
+      <aside class="aside">
+        <div class="avatar-frame">
+          <img src="/assets/img/headshot-800.jpg" alt="Jonathan Williams" width="800" height="800" fetchpriority="high" decoding="async">
+        </div>
+        <div class="dock">
+          <a href="https://scholar.google.com/citations?user=nNsp3XMAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0.5 9.5 12 1l11.5 8.5-4.742 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+          </a>
+          <a href="/assets/files/cv.pdf" title="Curriculum Vitae" class="dock-text">CV</a>
+          <a href="https://x.com/joncopewilliams" target="_blank" rel="noopener" title="X" aria-label="X">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/jonathan-copeland-williams-074865178/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.99 0 1.78-.77 1.78-1.72V1.72C24 .77 23.21 0 22.22 0z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/j0nwilll/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.73 3.73 0 0 1-1.38-.9 3.73 3.73 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.9 5.9 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.9 5.9 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.38 5.9 5.9 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.13A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
+          </a>
+          <a href="mailto:jw4199@princeton.edu" title="Email" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3.5 6 8.5 6.75L20.5 6"/></svg>
+          </a>
+        </div>
+        <ul class="hero-aff">
+          <li><span class="logo"><img src="/assets/img/logos/princeton.svg" alt="" width="29" height="32"></span><span><b>Princeton University</b>Ph.D. candidate, Computer Science</span></li>
+          <li><span class="logo"><img src="/assets/img/logos/stanford.svg" alt="" width="21" height="32"></span><span><b>Stanford University</b>B.S. Mathematics, 2025</span></li>
+          <li><span class="logo"><img src="/assets/img/logos/ibm.svg" alt="" width="32" height="12"></span><span><b>IBM Research</b>Prev. research intern</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWS + FUN ============ -->
+<section class="journal" id="news">
+  <div class="page news-split">
+    <div class="news-col">
+      <div class="sec-head">
+        <h2 class="sec-title">News</h2>
+      </div>
+      <ul class="log">
+        <li><span class="date">Dec 2026</span><span>Released <a href="https://arxiv.org/abs/2612.04683">Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models</a>, with Wenhao Chai, Esin Tureci, and Karthik Narasimhan.</span></li>
+        <li><span class="date">Oct 2026</span><span><span class="hl">Passed my Generals</span> (qualifying exam) and advanced to Ph.D. candidacy.</span></li>
+        <li><span class="date">Sep 2026</span><span>Two papers at NeurIPS 2026: <a href="https://arxiv.org/abs/2610.27041">hallucination detection in VLMs</a> in the Evaluations &amp; Datasets Track, and <a href="https://arxiv.org/abs/2610.00991">Adapter Thickets</a> at the Pre-to-Post workshop.</span></li>
+        <li><span class="date">Apr 2026</span><span><a href="https://arxiv.org/abs/2602.10520">RLTT</a> accepted to ICML 2026.</span></li>
+        <li><span class="date">Apr 2026</span><span><a href="https://arxiv.org/abs/2412.08812">Test-Time Alignment via Hypothesis Reweighting</a> accepted to TMLR.</span></li>
+        <li><span class="date">Apr 2026</span><span>Received the <a href="https://www.nsfgrfp.org/">NSF Graduate Research Fellowship</a>.</span></li>
+        <li><span class="date">Sep 2025</span><span><span class="hl">Started my Ph.D.</span> in Computer Science at Princeton, advised by Karthik Narasimhan.</span></li>
+        <li><span class="date">Jun 2025</span><span>Joined <a href="https://research.ibm.com/">IBM Research</a> in Yorktown Heights, NY as a Machine Learning Research Intern on the Time Series Foundation Modeling Team.</span></li>
+        <li><span class="date">Jun 2025</span><span><span class="hl">Graduated from Stanford</span> with a B.S. in Mathematics.</span></li>
+      </ul>
+    </div>
+
+    <aside class="fun-col" aria-labelledby="fun-title">
+      <div class="sec-head">
+        <h2 class="sec-title" id="fun-title">Fun</h2>
+        <a class="sec-more" href="/fun/">See all</a>
+      </div>
+      <a class="fun-teaser" href="/fun/" aria-label="Unc passed his yearly dunk check: watch on the Fun page">
+        <video data-clip muted loop playsinline preload="metadata" poster="/assets/img/fun/dunk-check-poster.jpg" width="540" height="960" aria-hidden="true">
+          <source src="/assets/img/fun/dunk-check.mp4" type="video/mp4">
+        </video>
+      </a>
+      <div class="post-meta"><span>Nov 16, 2026</span><span class="tag">Dunk check</span></div>
+      <h3 class="post-title"><a href="/fun/#dunk">Unc passed his yearly dunk check</a></h3>
+      <ul class="mini-list">
+        <li><div class="post-meta"><span>Dec 2, 2026</span><span class="tag">IM 3x3 Basketball</span></div><a href="/fun/#basketball">Intramural champions</a></li>
+        <li><div class="post-meta"><span>Nov 8, 2026</span><span class="tag">IM Soccer</span></div><a href="/fun/#soccer">A semifinal run</a></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ SELECTED PUBLICATIONS ============ -->
+<section class="journal" id="publications">
+  <div class="page">
+    <div class="sec-head">
+      <h2 class="sec-title">Selected publications</h2>
+      <a class="sec-more" href="/papers/">All publications</a>
+    </div>
+    <ul class="pubs">
+      <li class="pub">
+        <div class="pub-venue"><span class="pill grey">arXiv 2026</span></div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2612.04683">Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models</a></h3>
+          <p class="pub-authors"><b>Jonathan Williams</b>, Wenhao Chai, Esin Tureci, Karthik Narasimhan</p>
+          <p class="pub-tldr">Each extra loop helps less as looped models get deeper. Running the last loop twice in parallel and gating the two predictions beats adding another loop, at 14–29% less time per generated token.</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2612.04683">Paper</a></div>
+        </div>
+      </li>
+      <li class="pub">
+        <div class="pub-venue"><span class="pill">ICML 2026</span></div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2602.10520">Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models</a></h3>
+          <p class="pub-authors"><b>Jonathan Williams</b>, Esin Tureci</p>
+          <p class="pub-tldr">GRPO only credits a looped model's final latent state. RLTT spreads reward across the whole latent reasoning trajectory, improving mean math accuracy over GRPO by 5.8% at 1.4B and 10.9% at 2.6B.</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2602.10520">Paper</a><a href="https://github.com/jonwill8/RLTT">Code</a></div>
+        </div>
+      </li>
+      <li class="pub">
+        <div class="pub-venue"><span class="pill">TMLR 2026</span><small>ICML 2025 Workshop PUT</small></div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2412.08812">Test-Time Alignment via Hypothesis Reweighting</a></h3>
+          <p class="pub-authors">Yoonho Lee, <b>Jonathan Williams</b>, Henrik Marklund, Archit Sharma, Eric Mitchell, Anikait Singh, Chelsea Finn</p>
+          <p class="pub-tldr">A reward model with many heads, each a different valid reading of the preference data. A Bayesian update reweights the heads toward a new user from just 1–5 labeled examples.</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2412.08812">Paper</a></div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div>
+      <div class="foot-brand">Jonathan Williams</div>
+      <div class="foot-mail"><a href="mailto:jw4199@princeton.edu">jw4199@princeton.edu</a></div>
+    </div>
+    <div class="foot-meta">© <span data-year>2026</span></div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=1"></script>
+</body>
+</html>
