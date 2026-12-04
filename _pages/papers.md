@@ -7,6 +7,11 @@ toc: false
 
 ### 2026
 
+- **Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models**  
+   *Arxiv*  
+   **Jonathan Williams**, Wenhao Chai, Esin Tureci, Karthik Narasimhan  
+   [Paper](https://arxiv.org/abs/2612.04683v1) 
+
 - **Adapter Thickets: Splitting an RLVR Budget Beats Concentrating It**  
    *NeurIPS 2026 Workshop Pre-to-Post*  
    **Jonathan Williams**, Esin Tureci, Karthik Narasimhan  
