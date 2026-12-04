@@ -289,10 +289,15 @@ section.journal#hero { padding-top: clamp(40px, 6vw, 72px); }
 .clip-btn[aria-pressed="true"] .on { display: inline; }
 .clip-btn[aria-pressed="true"] .off { display: none; }
 
+/* Landscape clip: the video takes the wider column */
+.clip.wide { aspect-ratio: 16 / 9; }
+.fun-feature.landscape { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+
 @media (max-width: 760px) {
   .fun-grid { grid-template-columns: minmax(0, 1fr); }
-  .fun-feature { grid-template-columns: minmax(0, 1fr); }
+  .fun-feature, .fun-feature.landscape { grid-template-columns: minmax(0, 1fr); }
   .fun-feature .clip { max-width: 380px; width: 100%; }
+  .fun-feature .clip.wide { max-width: none; }
 }
 
 /* ---------- Lightbox ---------- */
