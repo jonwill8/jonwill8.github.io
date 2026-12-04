@@ -12,17 +12,15 @@ toc: false
    **Jonathan Williams**, Wenhao Chai, Esin Tureci, Karthik Narasimhan  
    [Paper](https://arxiv.org/abs/2612.04683v1) 
 
-- **Adapter Thickets: Splitting an RLVR Budget Beats Concentrating It**  
-   *NeurIPS 2026 Workshop Pre-to-Post*  
-   **Jonathan Williams**, Esin Tureci, Karthik Narasimhan  
-   [Paper](https://arxiv.org/abs/2610.00991) 
-
-
 - **Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models**  
    *ICML 2026*  
    **Jonathan Williams**, Esin Tureci  
    [Paper](https://arxiv.org/abs/2602.10520)
 
+- **Adapter Thickets: Splitting an RLVR Budget Beats Concentrating It**  
+   *NeurIPS 2026 Workshop Pre-to-Post*  
+   **Jonathan Williams**, Esin Tureci, Karthik Narasimhan  
+   [Paper](https://arxiv.org/abs/2610.00991) 
 
 - **An In-Depth Analysis of Hallucination Detection Methods for Vision-Language Models**  
    *NeurIPS 2026*  
